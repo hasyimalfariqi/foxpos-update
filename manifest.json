@@ -1,0 +1,17 @@
+{
+    "format": 1,
+    "app": "foxpos",
+    "kanal": "stabil",
+    "versi": "0.4.0",
+    "min_versi": "",
+    "commit": "3111da4f51b7",
+    "tanggal": "2026-12-17 13:32",
+    "berkas": "FoxPOS-app-0.4.0.fxu",
+    "ukuran": 4590316,
+    "sha256": "b2e51938f6a058e1aaa669e5a6365b883116dde7d679d75eba68b154653ba127",
+    "wajib": false,
+    "catatan": "Menu Lisensi: status dan aktivasi. Masa coba 60 hari tercatat saat login. Update berikutnya bisa diambil dari internet di Pengaturan > Update aplikasi.",
+    "tanda_tangan": "",
+    "zip_sha256": "92842c2402b3640796ae3272de4bb574c934b90e34df8c11f66c24989cf24978",
+    "enkripsi": "aes-256-gcm"
+}
