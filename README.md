@@ -2,4 +2,4 @@
 
 Rilis FoxPOS untuk update via internet. Paket terenkripsi (`.fxu`), hanya bisa dibuka FoxPOS.
 
-- `manifest.json` — versi 0.5.0, berkas `FoxPOS-app-0.5.0.fxu`
+- `manifest.json` — versi 0.5.1, berkas `FoxPOS-app-0.5.1.fxu`
