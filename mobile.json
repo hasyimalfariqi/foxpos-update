@@ -1,12 +1,12 @@
 {
     "app": "foxpos-mobile",
-    "versi": "0.1.6",
-    "kode": 106,
-    "foxpos": "0.5.7",
-    "berkas": "FoxPOS-Mobile-0.1.6.fxm",
-    "ukuran": 20124917,
-    "sha256": "a16bfd34ce8c053d62629c73eaf64598ec8d6fc4995b8c318b277324f22b190e",
-    "apk_sha256": "b891db39e5adfbbb6ff16f780ad9eef22797ee8cf10ad103d186720b79d96134",
-    "catatan": "Kamera depan tablet bisa dipakai sebagai scanner: tombol Kamera di kotak scan.",
-    "tanggal": "2026-12-29 10:24"
+    "versi": "0.1.9",
+    "kode": 109,
+    "foxpos": "0.5.8",
+    "berkas": "FoxPOS-Mobile-0.1.9.fxm",
+    "ukuran": 20141301,
+    "sha256": "cd73930f094347a21e22cbade8143da634de6249e95ba2364cfd9b7452ea1d6e",
+    "apk_sha256": "b6c9df5d659e7523d2296761763d0830715843f88c5ed1dc896ce56a8aa6f77f",
+    "catatan": "Kamera scanner: barcode di kemasan melengkung atau miring sekarang terbaca, ada preview kecil, dan pesan bila kamera bermasalah.",
+    "tanggal": "2026-12-30 05:13"
 }
